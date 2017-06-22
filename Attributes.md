@@ -6,7 +6,7 @@ The JSON data that is instantiated with the GitLab class is also an attribute of
 
 Example
 
-```Python3
+```Python
 def post(self, request, *args, **kwargs):
     json_data = json.loads(request.body.decode('utf-8'))
     GitLab_Obj = GitLab(json_data)
