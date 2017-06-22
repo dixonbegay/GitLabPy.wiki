@@ -10,5 +10,5 @@ Example
 def post(self, request, *args, **kwargs):
     json_data = json.loads(request.body.decode('utf-8'))
     GitLab_Obj = GitLab(json_data)
-    print(GitLab_Obj.json_data) // will print entire JSON object
+    print(GitLab_Obj.json_data) # <- will print entire JSON object
 ```
